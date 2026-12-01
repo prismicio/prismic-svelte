@@ -68,8 +68,8 @@
 		"@sveltejs/package": "^3.0.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@testing-library/svelte": "^5.4.2",
-		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.1.1",
+		"@types/node": "^26.6.11",
+		"@vitest/coverage-v8": "^5.1.2",
 		"globals": "^17.14.0",
 		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.80.0",
@@ -77,7 +77,7 @@
 		"standard-version": "^9.5.0",
 		"svelte": "^5.59.1",
 		"typescript": "^6.0.3",
-		"vitest": "^5.1.1"
+		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
 		"@prismicio/client": "^7.23.0",
