@@ -68,7 +68,7 @@
 		"@sveltejs/package": "^3.0.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@testing-library/svelte": "^5.4.2",
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"@vitest/coverage-v8": "^5.1.2",
 		"globals": "^17.15.0",
 		"happy-dom": "^21.0.4",
