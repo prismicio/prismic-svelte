@@ -11,8 +11,7 @@
 		repositoryName: string
 
 		/**
-		 * The host of the Prismic platform the repository lives on, such as `"eu.prismic.io"` or
-		 * `"wroom.io"`.
+		 * The host of the Prismic platform the repository lives on, such as `"eu.prismic.io"`.
 		 *
 		 * @defaultValue `"prismic.io"`
 		 */
