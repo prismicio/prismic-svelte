@@ -41,7 +41,7 @@ export const enableAutoPreviews = (config: EnableAutoPreviewsConfig): void => {
 	// 			preview: "https://example-prismic-repo.prismic.io/previews/abc:123?websitePreviewId=xyz"
 	// 		}
 	// 	}
-	if (cookie && /\.prismic\.io/.test(cookie)) {
+	if (cookie?.includes("/previews/")) {
 		config.client.queryContentFromRef(cookie)
 	}
 }
