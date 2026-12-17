@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.3.0](https://github.com/prismicio/prismic-svelte/compare/v3.2.0...v3.3.0) (2026-12-17)
+
+
+### Features
+
+* add a host prop to PrismicPreview ([#106](https://github.com/prismicio/prismic-svelte/issues/106)) ([82b7894](https://github.com/prismicio/prismic-svelte/commit/82b78945f2d80a4d93acf021bf64f508fb823e92))
+
 ## [3.2.0](https://github.com/prismicio/prismic-svelte/compare/v3.1.0...v3.2.0) (2026-11-04)
 
 
