@@ -10,6 +10,13 @@
 		 */
 		repositoryName: string
 
+		/**
+		 * The host of the Prismic platform the repository lives on, such as `"eu.prismic.io"`.
+		 *
+		 * @defaultValue `"prismic.io"`
+		 */
+		host?: string
+
 		/** The route parameter prefixed during preview sessions. */
 		routePrefix?: string
 
@@ -21,9 +28,14 @@
 		routePrefixName?: string
 	}
 
-	const { repositoryName, routePrefix = "preview", routePrefixName = routePrefix }: Props = $props()
+	const {
+		repositoryName,
+		host,
+		routePrefix = "preview",
+		routePrefixName = routePrefix,
+	}: Props = $props()
 
-	const toolbarSrc = $derived(getToolbarSrc(repositoryName, { version: 5 }))
+	const toolbarSrc = $derived(getToolbarSrc(repositoryName, { version: 5, host }))
 
 	/** Set to `true` when the next `beforeNavigate()` call should not prefix the route. */
 	let endingPreview = $state(false)
