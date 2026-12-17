@@ -33,11 +33,12 @@ const autoPreviewRef = async (cookie: string) => {
 
 it.each([
 	"https://qwerty.wroom.io/previews/abc:123",
+	"abc~xyz:p-draft",
 	JSON.stringify({
 		_tracker: "abc",
 		"qwerty.wroom.io": { preview: "https://qwerty.wroom.io/previews/abc:123" },
 	}),
-])("queries a preview on any host (%s)", async (cookie) => {
+])("queries a preview ref (%s)", async (cookie) => {
 	expect(await autoPreviewRef(cookie)).toBe(cookie)
 })
 
