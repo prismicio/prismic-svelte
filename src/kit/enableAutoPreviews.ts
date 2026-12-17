@@ -43,7 +43,7 @@ export const enableAutoPreviews = (config: EnableAutoPreviewsConfig): void => {
 	// 	}
 	//
 	// `redirectToPreviewURL` can also set a raw ref, such as the Page Builder's.
-	if (cookie && (!cookie.startsWith("{") || cookie.includes("/previews/"))) {
+	if (cookie && (!cookie.startsWith("{") || cookie.includes('"preview"'))) {
 		config.client.queryContentFromRef(cookie)
 	}
 }

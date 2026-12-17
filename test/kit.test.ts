@@ -38,6 +38,7 @@ it.each([
 		_tracker: "abc",
 		"qwerty.wroom.io": { preview: "https://qwerty.wroom.io/previews/abc:123" },
 	}),
+	JSON.stringify({ _tracker: "abc", "qwerty.wroom.io": { preview: "abc~xyz:p-draft" } }),
 ])("queries a preview ref (%s)", async (cookie) => {
 	expect(await autoPreviewRef(cookie)).toBe(cookie)
 })
