@@ -73,7 +73,7 @@
 		"globals": "^17.15.0",
 		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.82.0",
-		"oxlint": "^1.97.0",
+		"oxlint": "^1.98.0",
 		"standard-version": "^9.5.0",
 		"svelte": "^5.60.2",
 		"typescript": "^6.0.3",
