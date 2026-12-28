@@ -64,7 +64,7 @@
 	"devDependencies": {
 		"@prismicio/client": "^7.24.0",
 		"@prismicio/mock": "^0.7.2",
-		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/package": "^3.0.3",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@testing-library/svelte": "^5.4.2",
