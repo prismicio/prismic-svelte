@@ -22,10 +22,9 @@ yarn.lock
 # npm
 npm-debug.log*
 
-# tests
-coverage
-.eslintcache
-.nyc_output
+# playwright
+/test-results/
+/playwright-report/
 
 # .env
 .env

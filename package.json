@@ -12,6 +12,10 @@
 		"type": "git",
 		"url": "ssh://git@github.com/prismicio/prismic-svelte.git"
 	},
+	"workspaces": [
+		".",
+		"e2e-projects/*"
+	],
 	"files": [
 		"./dist"
 	],
@@ -48,33 +52,28 @@
 	"scripts": {
 		"build": "svelte-package --input ./src",
 		"dev": "svelte-package --input ./src --watch",
+		"e2e": "npm run build && playwright test",
+		"e2e:ui": "npm run e2e -- --ui",
 		"format": "oxfmt",
 		"prepare": "npm run build",
 		"lint": "oxlint --deny-warnings",
 		"types": "tsc --noEmit",
-		"unit": "vitest run --coverage",
-		"unit:watch": "vitest watch",
-		"test": "npm run lint && npm run types && npm run unit && npm run build"
+		"test": "npm run lint && npm run types && npm run e2e"
 	},
 	"dependencies": {
 		"@prismicio/simulator": "^0.2.4",
 		"esm-env": "^1.2.2"
 	},
 	"devDependencies": {
+		"@playwright/test": "^1.66.1",
 		"@prismicio/client": "^7.24.0",
-		"@prismicio/mock": "^0.7.2",
 		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/package": "^3.0.3",
-		"@sveltejs/vite-plugin-svelte": "^7.4.0",
-		"@testing-library/svelte": "^5.4.2",
 		"@types/node": "^26.6.12",
-		"@vitest/coverage-v8": "^5.1.2",
-		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.82.0",
 		"oxlint": "^1.99.0",
 		"svelte": "^5.60.2",
-		"typescript": "^6.0.3",
-		"vitest": "^5.1.2"
+		"typescript": "^6.0.3"
 	},
 	"peerDependencies": {
 		"@prismicio/client": "^7.24.0",

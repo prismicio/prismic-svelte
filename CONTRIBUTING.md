@@ -13,11 +13,10 @@ The following setup is required to work on this project:
 
 ## :memo: Project-specific notes
 
-<!-- Share information about the repository. -->
-<!-- What specific knowledge do contributors need? -->
-
-> [!TIP]
-> Please update this section with helpful notes for contributors.
+- The tests use [Playwright](https://playwright.dev/) with a SvelteKit app in `e2e-projects/sveltekit`.
+- The app uses the built package, and reads content from a Prismic repository that the tests create and delete.
+- Copy `.env.test.example` to `.env.test.local`, and add the credentials of a Prismic account made for tests.
+- Run `npx playwright install chromium` once before you run the tests.
 
 ## :construction_worker: Develop
 
@@ -54,9 +53,9 @@ node --run format
 # Test your changes before requesting a review.
 # All changes should be tested. No failing tests are allowed.
 node --run test
-# Run only unit tests (optionally in watch mode):
-node --run unit
-node --run unit:watch
+# Run only E2E tests (optionally in UI mode):
+node --run e2e
+node --run e2e:ui
 # Run only type tests
 node --run types
 ```
