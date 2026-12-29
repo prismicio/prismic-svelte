@@ -1,4 +1,4 @@
-import { version } from "../../package.json"
+import { version } from "@prismicio/svelte/package.json"
 
 /**
  * Returns a `prismic.dev/msg` URL for a given message slug.
