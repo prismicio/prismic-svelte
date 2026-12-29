@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.3.1](https://github.com/prismicio/prismic-svelte/compare/v3.3.0...v3.3.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* remove undeclared `imgix-url-builder` type import ([#115](https://github.com/prismicio/prismic-svelte/issues/115)) ([a368c7c](https://github.com/prismicio/prismic-svelte/commit/a368c7c509858a139f9025f904606462f7f31496))
+
 ## [3.3.0](https://github.com/prismicio/prismic-svelte/compare/v3.2.0...v3.3.0) (2026-12-17)
 
 
