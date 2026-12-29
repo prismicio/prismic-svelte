@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { asImagePixelDensitySrcSet, asImageWidthSrcSet, isFilled } from "@prismicio/client"
-	import type { ImageFieldImage } from "@prismicio/client"
-	import type { ImgixURLParams } from "imgix-url-builder"
+	import type { asImageSrc, ImageFieldImage } from "@prismicio/client"
 	import type { HTMLImgAttributes } from "svelte/elements"
+
+	type ImgixURLParams = NonNullable<Parameters<typeof asImageSrc>[1]>
 
 	type Props = Omit<HTMLImgAttributes, "src" | "srcset" | "alt"> & {
 		/** The Prismic image field or thumbnail to render. */
