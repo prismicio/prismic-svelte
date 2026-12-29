@@ -4,4 +4,4 @@
 	const { children }: { children: Snippet } = $props()
 </script>
 
-<div class="custom">{@render children()}</div>
+<span class="custom">{@render children()}</span>

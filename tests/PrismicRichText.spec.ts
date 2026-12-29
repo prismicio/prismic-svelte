@@ -37,7 +37,7 @@ test("renders nothing when passed an empty field", async ({ page }) => {
 
 test("renders with Svelte components", async ({ page }) => {
 	expect(await html(page.getByTestId("component"))).toBe(
-		'<div class="custom">Title</div><p><div class="custom">Some</div> text</p>',
+		'<span class="custom">Title</span><p><span class="custom">Some</span> text</p>',
 	)
 })
 
