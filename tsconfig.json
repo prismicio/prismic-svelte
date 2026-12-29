@@ -15,5 +15,5 @@
 		"jsx": "preserve",
 		"lib": ["esnext", "dom"]
 	},
-	"exclude": ["node_modules", "dist", "examples"]
+	"exclude": ["node_modules", "dist"]
 }

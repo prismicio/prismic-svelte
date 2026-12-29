@@ -1,7 +1,6 @@
 # custom
 *.tgz
 dist
-examples/**/package-lock.json
 .svelte-kit
 
 # os

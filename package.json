@@ -13,8 +13,7 @@
 		"url": "ssh://git@github.com/prismicio/prismic-svelte.git"
 	},
 	"files": [
-		"./dist",
-		"./src"
+		"./dist"
 	],
 	"type": "module",
 	"main": "./dist/index.js",
@@ -70,11 +69,9 @@
 		"@testing-library/svelte": "^5.4.2",
 		"@types/node": "^26.6.12",
 		"@vitest/coverage-v8": "^5.1.2",
-		"globals": "^17.15.1",
 		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.82.0",
 		"oxlint": "^1.99.0",
-		"standard-version": "^9.5.0",
 		"svelte": "^5.60.2",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2"
