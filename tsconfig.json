@@ -1,4 +1,5 @@
 {
+	"contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
 	"compilerOptions": {
 		"strict": true,
 		"skipLibCheck": true,

@@ -8,7 +8,7 @@ This package is primarily maintained by [Prismic](https://prismic.io)[^1]. Exter
 
 The following setup is required to work on this project:
 
-- Node.js
+- Node.js 24.22 or later
 - npm CLI
 
 ## :memo: Project-specific notes

@@ -20,29 +20,29 @@
 		"./dist"
 	],
 	"type": "module",
-	"main": "./dist/index.js",
-	"module": "./dist/index.js",
-	"types": "./dist/index.d.ts",
+	"main": "./dist/src/index.js",
+	"module": "./dist/src/index.js",
+	"types": "./dist/types/index.d.ts",
 	"typesVersions": {
 		"*": {
 			"*": [
-				"dist/index.d.ts"
+				"dist/types/index.d.ts"
 			],
 			"kit": [
-				"dist/kit/index.d.ts"
+				"dist/types/kit/index.d.ts"
 			]
 		}
 	},
 	"exports": {
 		".": {
-			"types": "./dist/index.d.ts",
-			"svelte": "./dist/index.js",
-			"default": "./dist/index.js"
+			"types": "./dist/types/index.d.ts",
+			"svelte": "./dist/src/index.js",
+			"default": "./dist/src/index.js"
 		},
 		"./kit": {
-			"types": "./dist/kit/index.d.ts",
-			"svelte": "./dist/kit/index.js",
-			"default": "./dist/kit/index.js"
+			"types": "./dist/types/kit/index.d.ts",
+			"svelte": "./dist/src/kit/index.js",
+			"default": "./dist/src/kit/index.js"
 		},
 		"./package.json": "./package.json"
 	},
@@ -57,7 +57,7 @@
 		"format": "oxfmt",
 		"prepare": "npm run build",
 		"lint": "oxlint --deny-warnings",
-		"types": "tsc --noEmit",
+		"types": "tsc --noEmit --runExternalCode",
 		"test": "npm run lint && npm run types && npm run e2e"
 	},
 	"dependencies": {
@@ -68,12 +68,12 @@
 		"@playwright/test": "^1.66.1",
 		"@prismicio/client": "^7.24.0",
 		"@sveltejs/kit": "^3.7.0",
-		"@sveltejs/package": "^3.0.3",
+		"@sveltejs/package": "^4.0.1",
 		"@types/node": "^26.6.12",
 		"oxfmt": "^0.82.0",
 		"oxlint": "^1.99.0",
 		"svelte": "^5.60.2",
-		"typescript": "^6.0.3"
+		"typescript": "^7.1.2"
 	},
 	"peerDependencies": {
 		"@prismicio/client": "^7.24.0",

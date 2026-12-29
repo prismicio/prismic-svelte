@@ -52,12 +52,7 @@ jobs:
           retention-days: 30
 
   types:
-    name: "types (TypeScript ${{ matrix.typescript }})"
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        typescript: ["5", "6", "7"]
-      fail-fast: false
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -65,5 +60,9 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
-      - run: npm install --no-save typescript@${{ matrix.typescript }} && npx tsc --version
       - run: npm run types
+      # Users can have an older TypeScript than the one that builds the package.
+      - run: >
+          npx --yes --package typescript@6 tsc --ignoreConfig --noEmit --strict
+          --target esnext --module esnext --moduleResolution bundler
+          dist/types/index.d.ts dist/types/kit/index.d.ts
