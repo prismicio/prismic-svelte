@@ -73,9 +73,9 @@
 		"globals": "^17.15.1",
 		"happy-dom": "^21.0.4",
 		"oxfmt": "^0.82.0",
-		"oxlint": "^1.99.0",
+		"oxlint": "^1.100.0",
 		"standard-version": "^9.5.0",
-		"svelte": "^5.60.2",
+		"svelte": "^5.63.0",
 		"typescript": "^6.0.3",
 		"vitest": "^5.1.2"
 	},
